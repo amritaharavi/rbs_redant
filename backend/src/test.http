@@ -1,0 +1,67 @@
+POST http://localhost:3000/api/v1/users
+Content-Type: application/json
+
+{
+  "name": "Amrita",
+  "email": "amrita@example.com"
+}
+
+
+
+
+### Add Room 1
+POST http://localhost:3000/api/v1/rooms
+Content-Type: application/json
+
+{
+  "name": "Ajeya",
+  "capacity":6
+}
+
+### Add Room 2
+POST http://localhost:3000/api/v1/rooms
+Content-Type: application/json
+
+{
+  "name": "Bhishma",
+  "capacity": 12
+}
+
+### Add Room 3
+POST http://localhost:3000/api/v1/rooms
+Content-Type: application/json
+
+{
+  "name": "games",
+  "capacity": 4
+}
+
+### Add Booking 1
+POST http://localhost:3000/api/v1/bookings
+Content-Type: application/json
+
+{
+  "userId": "u001",
+  "roomId": "r101",
+  "date": "2023-10-01"
+}
+
+### Add Booking 2
+POST http://localhost:3000/api/v1/bookings
+Content-Type: application/json
+
+{
+  "userId": "u002",
+  "roomId": "r102",
+  "date": "2023-10-02"
+}
+
+### Add Booking 3
+POST http://localhost:3000/api/v1/bookings
+Content-Type: application/json
+
+{
+  "userId": "u003",
+  "roomId": "r103",
+  "date": "2023-10-03"
+}

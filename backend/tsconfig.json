@@ -1,0 +1,36 @@
+{
+  
+  "compilerOptions": {
+     "esModuleInterop": true,
+ 
+     "rootDir": "./src",
+     "outDir": "./dist",
+    
+  
+    "paths": {
+      "@models/*": ["../../models/*"],
+      "@middlewares/*": ["../middlewares/*"]
+    }
+  },
+
+    "module": "nodenext",
+    "target": "esnext",
+    "types": ["jest", "node"],
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "strict": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+    
+  }
+
+
+
+  
